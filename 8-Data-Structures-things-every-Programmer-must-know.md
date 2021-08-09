@@ -4,6 +4,15 @@ Nearly every program and software system has data structures. [Data structure](h
 
 This article will briefly explain 8 data structures that every programmer should know.
 
+* [Array](https://github.com/javatpoint/Data-Structure/wiki/8-Data-Structures-things-every-Programmer-must-know#1-array)
+* [Linked list](https://github.com/javatpoint/Data-Structure/wiki/8-Data-Structures-things-every-Programmer-must-know#2-linked-list)
+* [Stacks](https://github.com/javatpoint/Data-Structure/wiki/8-Data-Structures-things-every-Programmer-must-know#3-stacks)
+* [Queue](https://github.com/javatpoint/Data-Structure/wiki/8-Data-Structures-things-every-Programmer-must-know#4-queues)
+* [Hash Table]( https://github.com/javatpoint/Data-Structure/wiki/8-Data-Structures-things-every-Programmer-must-know#5-hash-tables)
+* [Tree](https://github.com/javatpoint/Data-Structure/wiki/8-Data-Structures-things-every-Programmer-must-know#6-trees)
+* [Heap](https://github.com/javatpoint/Data-Structure/wiki/8-Data-Structures-things-every-Programmer-must-know#7-heaps)
+* [Graph](https://github.com/javatpoint/Data-Structure/wiki/8-Data-Structures-things-every-Programmer-must-know#8-graph)
+
 ## 1. Array
 
 An array is a fixed-size structure that can hold items of the exact same data type. An array can contain integers, floating-point numbers or strings. It also includes arrays of multiple arrays (such a 2-dimensional array). Random access is possible with arrays because they are indexed.
